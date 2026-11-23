@@ -1,0 +1,14 @@
+name: eg-queue-worker
+metadata:
+  template: eg-queue-worker
+
+hooks:
+  preup:
+    shell: pwsh
+    run: ./scripts/configure-azd.ps1
+  preprovision:
+    shell: pwsh
+    run: ./scripts/configure-azd.ps1
+  postprovision:
+    shell: pwsh
+    run: ./scripts/postprovision-azd.ps1

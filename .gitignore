@@ -1,0 +1,9 @@
+# Generated PowerShell test reports
+testResults.xml
+
+# Azure Developer CLI local environments and deployment state
+.azure/
+
+# Local configuration and secrets
+.env
+.env.*
